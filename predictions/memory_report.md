@@ -1,7 +1,7 @@
 # Memory Report — Prediction Ledger & Outcomes
 
-Generated: 2026-10-27T04:02:05
-Ledger records: 6
+Generated: 2026-11-20T04:52:53
+Ledger records: 8
 Outcome records: 1
 
 ## 1. Range evolution
@@ -14,6 +14,8 @@ Outcome records: 1
 | 3 | 2026-10-22T00:41:43 | 35-64% | 49.5 | analyses/10_revised_synthesis_round5.md | — | — |
 | 4 | 2026-10-22T01:34:32 | 35-65% | 50.0 | analyses\10_revised_synthesis_round5.md | — | — |
 | 5 | 2026-10-27T04:02:04 | 36-66% | 51.0 | analyses\10_revised_synthesis_round5.md | — | — |
+| 6 | 2026-11-14T13:28:40 | 17-47% | 32.0 | analyses\10_revised_synthesis_round5.md | — | — |
+| 7 | 2026-11-20T04:52:53 | 21-51% | 36.0 | analyses\10_revised_synthesis_round5.md | — | — |
 
 ## 2. Calibration
 
@@ -27,8 +29,8 @@ Reference: 0 = perfect, 0.25 = coin-flip at 50%, 1 = worst.
 ## 3. Range drift
 
 - First midpoint: 57.5
-- Latest midpoint: 51.0
-- Net drift: -6.5 points
+- Latest midpoint: 36.0
+- Net drift: -21.5 points
 
 - Direction: the model has moved **down** over successive rounds.
 

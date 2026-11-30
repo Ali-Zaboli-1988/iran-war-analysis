@@ -1,0 +1,19 @@
+{
+ "generated_at": "2026-11-20T04:52:53",
+ "digest": "rss_iran_2026-11-17_2026-11-20.md",
+ "total_items": 1317,
+ "english": {
+  "items": 983,
+  "fear": 799,
+  "anger": 74,
+  "hope": 155,
+  "fear_to_anger": 10.8
+ },
+ "persian": {
+  "items": 334,
+  "fear": 162,
+  "anger": 44,
+  "hope": 45,
+  "fear_to_anger": 3.68
+ }
+}
